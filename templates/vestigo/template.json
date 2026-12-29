@@ -1,0 +1,7 @@
+{
+  "name": "Vestigo",
+  "description": "Self-hosted game tracker for play time, sessions and achievements across Steam, Xbox, PlayStation, Nintendo and more",
+  "author": "cmgfender",
+  "icon_url": "https://raw.githubusercontent.com/cmgfender/playtracker/main/public/icon.svg",
+  "tags": ["games"]
+}

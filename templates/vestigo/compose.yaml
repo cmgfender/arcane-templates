@@ -1,0 +1,24 @@
+x-arcane:
+  icon: https://raw.githubusercontent.com/cmgfender/playtracker/main/public/icon.svg
+  urls:
+    - https://github.com/cmgfender/playtracker
+
+services:
+  vestigo:
+    image: ghcr.io/cmgfender/vestigo:latest
+    container_name: vestigo
+    restart: unless-stopped
+    environment:
+      TZ: ${TZ}
+      PUID: ${PUID}
+      PGID: ${PGID}
+      VESTIGO_PASSWORD: ${VESTIGO_PASSWORD}
+    ports:
+      - "${VESTIGO_PORT}:7720"
+    volumes:
+      - vestigo-data:/data
+    labels:
+      com.getarcaneapp.arcane.icon: https://raw.githubusercontent.com/cmgfender/playtracker/main/public/icon.svg
+
+volumes:
+  vestigo-data:
