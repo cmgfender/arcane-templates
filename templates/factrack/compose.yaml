@@ -1,0 +1,21 @@
+x-arcane:
+  icon: https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/icon.png
+  urls:
+    - https://charleschuckcharlie.com/factrack/server
+    - https://github.com/cmgfender/factrack-server
+
+services:
+  factrack:
+    image: ghcr.io/cmgfender/factrack-server:latest
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8642}:8642"
+    environment:
+      TZ: ${TZ:-Etc/UTC}
+      PUID: ${PUID:-1000}
+      PGID: ${PGID:-1000}
+    volumes:
+      - ${BASE_PATH}/config:/config
+      - ${MEDIA_PATH}:/media
+    labels:
+      com.getarcaneapp.arcane.icon: https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/icon.png

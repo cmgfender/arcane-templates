@@ -1,0 +1,7 @@
+{
+  "name": "Factrack",
+  "description": "Trivia for the movies and shows you own, as a subtitle track for Plex, Jellyfin or Emby.",
+  "author": "cmgfender",
+  "icon_url": "https://raw.githubusercontent.com/cmgfender/factrack-server/main/unraid/icon.png",
+  "tags": ["media", "media-server"]
+}
